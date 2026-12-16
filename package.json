@@ -23,11 +23,11 @@
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
     "@actions/io": "^3.0.2",
-    "@aws-sdk/client-ec2-instance-connect": "^3.1186.0",
-    "@aws-sdk/client-ssm": "^3.1186.0"
+    "@aws-sdk/client-ec2-instance-connect": "^3.1190.0",
+    "@aws-sdk/client-ssm": "^3.1190.0"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.45.0",
-    "oxlint": "^1.97.0"
+    "@vercel/ncc": "^0.45.1",
+    "oxlint": "^1.98.0"
   }
 }
