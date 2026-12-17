@@ -1,21 +1,22 @@
 version: 2
 
+# Version updates are off (open-pull-requests-limit: 0). Only security updates open PRs.
+# Restricting those to critical severity is a repository rule, not something this file can express.
 updates:
   - package-ecosystem: npm
     directory: /
     schedule:
       interval: cron
       cronjob: "0 3 15 * *"
-    cooldown:
-      default-days: 7
-      semver-major-days: 14
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
     groups:
       aws-sdk:
+        applies-to: security-updates
         patterns:
           - "@aws-sdk/*"
           - "@smithy/*"
       actions-toolkit:
+        applies-to: security-updates
         patterns:
           - "@actions/*"
 
@@ -24,9 +25,9 @@ updates:
     schedule:
       interval: cron
       cronjob: "0 3 15 * *"
-    cooldown:
-      default-days: 7
+    open-pull-requests-limit: 0
     groups:
       actions:
+        applies-to: security-updates
         patterns:
           - "*"
